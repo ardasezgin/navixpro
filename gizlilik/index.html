@@ -27,7 +27,7 @@
 <main>
 <div class="card">
 <h1>NaviX <span>Pro</span> Gizlilik Politikası</h1>
-<p class="date">Yürürlük tarihi: 2 Aralık 2026</p>
+<p class="date">Yürürlük tarihi: 18 Aralık 2026</p>
 
 <p>NaviX Pro, taksi ve TAG sürücülerinin günlük gelir, gider ve net kârlarını takip etmeleri için hazırlanmış bir mobil uygulamadır. Bu metin, uygulamayı kullanırken hangi bilgilerin işlendiğini ve haklarınızı 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) çerçevesinde açıklar.</p>
 
@@ -38,41 +38,53 @@ E-posta: <a href="mailto:navixproapp@gmail.com">navixproapp@gmail.com</a></p>
 
 <h2>2. Kısaca</h2>
 <ul>
-  <li>Hesap açmanız gerekmez.</li>
-  <li>Girdiğiniz kayıtlar <strong>yalnızca kendi telefonunuzda</strong> saklanır; bizim sunucularımıza gönderilmez.</li>
+  <li><strong>Android (Google Play):</strong> Uygulamaya cep telefonu numaranızla, SMS koduyla giriş yaparsınız. Kayıtlarınız telefonunuzda tutulur ve telefon değiştirdiğinizde kaybolmaması için hesabınıza bağlı bulut yedeğine (Google Firebase) otomatik olarak kopyalanır.</li>
+  <li><strong>iPhone (App Store):</strong> Hesap açmanız gerekmez. Kayıtlarınız yalnızca kendi telefonunuzda saklanır; bize gönderilmez.</li>
   <li>Uygulamada reklam, reklam kimliği, analiz ya da izleme aracı yoktur.</li>
   <li>Verileriniz satılmaz, kiralanmaz ve pazarlama için kullanılmaz.</li>
 </ul>
 
-<h2>3. Telefonunuzda saklanan bilgiler</h2>
-<p>Aşağıdaki bilgileri siz girersiniz ve bunlar yalnızca cihazınızdaki uygulama veritabanında tutulur:</p>
+<h2>3. Uygulamaya girdiğiniz bilgiler</h2>
+<p>Aşağıdaki bilgileri siz girersiniz. Bunlar telefonunuzdaki uygulama veritabanında tutulur; Android'de ayrıca 4. maddede anlatılan bulut yedeğine kopyalanır:</p>
 <ul>
-  <li>Yolcu ücretleri, ödeme türü (IBAN / kart / nakit), giderler, yakıt bilgileri, notlar ve hedefler.</li>
+  <li>Yolcu ücretleri, ödeme türü (IBAN / kart / nakit), çalışılan platform, giderler, KM kayıtları, notlar ve hedefler.</li>
   <li>İsteğe bağlı profil bilgileri: ad soyad, telefon, e-posta, araç plakası.</li>
-  <li>İsteğe bağlı profil fotoğrafı: galeriden seçtiğiniz fotoğrafın bir kopyası uygulama klasöründe saklanır. Uygulama kamera ya da konum izni istemez.</li>
-  <li>Uygulama ayarları (sürücü türü, uygulama kilidi tercihi, ücretsiz deneme süresinin başlangıç zamanı).</li>
+  <li>Uygulama ayarları (sürücü türü, uygulama kilidi tercihi vb.).</li>
 </ul>
-<p>Bu bilgilere biz erişemeyiz. Uygulamayı sildiğinizde ya da Ayarlar → “Tüm kayıtları sil” seçeneğini kullandığınızda telefonunuzdan silinir.</p>
+<p>İsteğe bağlı profil fotoğrafı: galeriden seçtiğiniz fotoğrafın bir kopyası yalnızca telefonunuzdaki uygulama klasöründe saklanır, buluta gönderilmez. Uygulama kamera ya da konum izni istemez.</p>
 
-<h2>4. Yedekleme ve dışa aktarma</h2>
+<h2>4. Telefonla giriş ve bulut yedeği (yalnızca Android)</h2>
+<p>Android sürümünde hesabınızı oluşturmak ve kayıtlarınızı korumak için Google LLC'nin Firebase hizmetlerini kullanırız:</p>
+<ul>
+  <li><strong>Firebase Authentication:</strong> Cep telefonu numaranız, SMS doğrulama koduyla giriş yapabilmeniz için işlenir.</li>
+  <li><strong>Cloud Firestore:</strong> 3. maddedeki kayıtlarınız ve ayarlarınız, yalnızca sizin hesabınızın erişebildiği bir alanda saklanır. Böylece uygulamayı silip yeniden kurduğunuzda ya da telefon değiştirdiğinizde kayıtlarınız geri gelir.</li>
+</ul>
+<p>Amaç hesabınızın oluşturulması ve kayıtlarınızın yedeklenmesidir; hukuki sebep hizmet sözleşmesinin kurulması ve ifasıdır (KVKK m. 5/2-c). Firebase sunucuları yurt dışında bulunabilir; aktarım KVKK m. 9'a uygun olarak yapılır. Veriler aktarım sırasında şifrelenir (HTTPS/TLS). Bu verileri reklam, pazarlama ya da profil çıkarma için kullanmayız.</p>
+
+<h2 id="hesap-silme">5. Hesabınızı ve verilerinizi silme</h2>
+<ul>
+  <li><strong>Uygulama içinden (Android):</strong> Ayarlar → <strong>Hesabımı Sil</strong>. Hesabınız, telefon numaranız ve buluttaki tüm kayıtlarınız hemen silinir; telefonunuzdaki kayıtlar da temizlenir.</li>
+  <li><strong>Uygulamaya erişemiyorsanız:</strong> Hesabınızın bağlı olduğu telefon numarasını yazarak <a href="mailto:navixproapp@gmail.com?subject=Hesap%20silme%20talebi">navixproapp@gmail.com</a> adresine “Hesap silme talebi” konulu bir e-posta gönderin. Hesabınız ve tüm verileriniz en geç 30 gün içinde silinir ve size bilgi verilir.</li>
+  <li><strong>iPhone:</strong> Hesap olmadığı için kayıtlarınız yalnızca telefonunuzdadır; Ayarlar → “Tüm kayıtları sil” ile ya da uygulamayı silerek kaldırabilirsiniz.</li>
+</ul>
+<p>Silinen veriler geri getirilemez. Yasal bir saklama zorunluluğu olmadıkça hiçbir kopya tutulmaz.</p>
+
+<h2>6. Dosya yedeği ve dışa aktarma</h2>
 <p>Yedek dosyası ya da Excel (CSV) dökümü yalnızca siz istediğinizde oluşturulur ve telefonunuzun paylaşma menüsüyle sizin seçtiğiniz yere (ör. e-posta, Google Drive, WhatsApp) gönderilir. Bu dosyaları gönderdiğiniz hizmetlerin kendi gizlilik kuralları geçerlidir.</p>
 
-<h2>5. Uygulama kilidi (parmak izi / yüz tanıma)</h2>
+<h2>7. Uygulama kilidi (parmak izi / yüz tanıma)</h2>
 <p>Uygulama kilidini açarsanız doğrulama telefonunuzun işletim sistemi tarafından yapılır. Parmak izi ya da yüz verileriniz uygulamaya veya bize hiçbir zaman iletilmez.</p>
 
-<h2>6. Uygulama ayarlarının kontrolü</h2>
-<p>Uygulama, abonelik kurallarının açık olup olmadığını öğrenmek için Google Firebase (Cloud Firestore) üzerinde herkese açık bir ayar belgesini okur. Bu sırada sizinle ilgili hiçbir kişisel bilgi ya da kayıt gönderilmez. İnternet bağlantısının doğası gereği Google, isteğin geldiği IP adresini teknik olarak görebilir; bu bilgi bizim tarafımızdan saklanmaz ve kimliğinizle ilişkilendirilmez.</p>
+<h2>8. Abonelik ve ödemeler</h2>
+<p>İlk 3 gün ücretsizdir. Sonrasında abonelik satın alma işlemleri Google Play ya da App Store üzerinden yapılır. Ödeme bilgileriniz (kart vb.) mağaza tarafından işlenir; biz bu bilgilere erişemeyiz. Aboneliğin geçerli olup olmadığını öğrenmek için abonelik altyapısı sağlayıcımız RevenueCat, Inc. kullanılır: RevenueCat'e mağazanın bildirdiği satın alma bilgileri (ürün, tarih, geçerlilik) ve uygulamanın oluşturduğu rastgele bir kullanıcı kimliği iletilir; adınız, telefon numaranız ya da kayıtlarınız iletilmez. Uygulama ayrıca abonelik kurallarının açık olup olmadığını öğrenmek için Firebase üzerindeki herkese açık bir ayar belgesini okur; bu sırada sizinle ilgili bir bilgi gönderilmez. Aboneliğinizi mağaza hesabınızın ayarlarından yönetebilir ve iptal edebilirsiniz.</p>
 
-<h2>7. Abonelik ve ödemeler</h2>
-<p>İlk 3 gün ücretsizdir. Sonrasında abonelik satın alma işlemleri Google Play ya da App Store üzerinden yapılır. Ödeme bilgileriniz (kart vb.) mağaza tarafından işlenir; biz bu bilgilere erişemeyiz. Mağaza bize yalnızca aboneliğin geçerli olup olmadığını bildirir. Aboneliğinizi mağaza hesabınızın ayarlarından yönetebilir ve iptal edebilirsiniz.</p>
-
-<h2>8. Çocuklar</h2>
+<h2>9. Çocuklar</h2>
 <p>NaviX Pro, sürücülere yönelik bir iş uygulamasıdır ve 18 yaşından küçükler için tasarlanmamıştır.</p>
 
-<h2>9. Haklarınız</h2>
-<p>KVKK'nın 11. maddesi kapsamında kişisel verilerinizin işlenip işlenmediğini öğrenme, düzeltilmesini veya silinmesini isteme ve diğer haklarınızı kullanmak için <a href="mailto:navixproapp@gmail.com">navixproapp@gmail.com</a> adresine yazabilirsiniz. Kayıtlarınız yalnızca telefonunuzda bulunduğu için düzeltme ve silme işlemlerini uygulama içinden doğrudan kendiniz de yapabilirsiniz.</p>
+<h2>10. Haklarınız</h2>
+<p>KVKK'nın 11. maddesi kapsamında kişisel verilerinizin işlenip işlenmediğini öğrenme, düzeltilmesini veya silinmesini isteme ve diğer haklarınızı kullanmak için <a href="mailto:navixproapp@gmail.com">navixproapp@gmail.com</a> adresine yazabilirsiniz. Kayıtlarınızı uygulama içinden doğrudan kendiniz de düzeltebilir ve silebilirsiniz.</p>
 
-<h2>10. Değişiklikler</h2>
+<h2>11. Değişiklikler</h2>
 <p>Bu politika güncellenirse yeni sürüm bu sayfada yayınlanır ve yürürlük tarihi değiştirilir. Önemli değişiklikler uygulama içinde ayrıca duyurulur.</p>
 
 <p class="muted">Sorularınız için: <a href="mailto:navixproapp@gmail.com">navixproapp@gmail.com</a></p>
